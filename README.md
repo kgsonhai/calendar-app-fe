@@ -1,12 +1,13 @@
 # Weekly Workout Planner
 
-Arrange workouts across a week in a React calendar. Move an entire session to another day or drag one exercise into a different workout.
+Plan a week of workouts in React and see the sets, reps and weights for each exercise. The planner uses the browser's native HTML Drag and Drop API for both workouts and individual exercises.
 
 ## Try it
 
-1. Use <img src="public/add-icon.svg" alt="Add" width="16"> on a day to create a workout.
-2. Drag a workout to a new day and check that its exercises move with it.
-3. Move one exercise between sessions. The <img src="public/elipsis-icon.svg" alt="Ellipsis" width="16"> icon appears on the workout card.
+1. Click **+** beside a date to create a workout.
+2. Click **+** inside the workout card to add a sample exercise.
+3. Drag the workout by its header onto an empty area of another day to move the entire session.
+4. Drag an exercise onto another workout card to move just that exercise.
 
 The calendar starts with [sample training data](src/mockData.js). Changes live in React state and reset on refresh.
 
